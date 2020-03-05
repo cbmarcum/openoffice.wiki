@@ -17,3 +17,6 @@ git checkout trunk
 # merge changes from the upstream repository into your fork
 git merge upstream/trunk
 ----
+https://cwiki.apache.org/confluence/display/ANT/Publishing+Maven+Artifacts+With+Ant+And+Ivy[Publishing Maven Artifacts]
+
+http://commons.apache.org/sandbox/commons-openpgp/signer.html[Signer Ant Task]
