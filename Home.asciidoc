@@ -21,4 +21,4 @@ https://cwiki.apache.org/confluence/display/ANT/Publishing+Maven+Artifacts+With+
 
 http://commons.apache.org/sandbox/commons-openpgp/signer.html[Signer Ant Task]
 
-main/solenv/ant/aoo-ant.xml is imported into Ant build.xml files.
+https://github.com/cbmarcum/openoffice/blob/trunk/main/solenv/ant/aoo-ant.xml[main/solenv/ant/aoo-ant.xml] is imported into Ant build.xml files.
