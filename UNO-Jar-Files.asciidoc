@@ -1,0 +1,5 @@
+////
+source format AsciiDoc
+////
+== Previous Work
+https://wiki.openoffice.org/wiki/Uno/Java/MavenBundles
