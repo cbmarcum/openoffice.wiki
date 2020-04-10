@@ -16,6 +16,17 @@ git checkout trunk
 
 # merge changes from the upstream repository into your fork
 git merge upstream/trunk
+
+# commit updates to stage trunk
+git commit -m "some message"
+# push to working repo
+git push
+
+# merge updates to feature branch
+git checkout mavenjars
+git merge trunk
+
+
 ----
 https://cwiki.apache.org/confluence/display/ANT/Publishing+Maven+Artifacts+With+Ant+And+Ivy[Publishing Maven Artifacts]
 
